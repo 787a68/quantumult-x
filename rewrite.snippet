@@ -1281,7 +1281,6 @@ https?://interface\d?\.music\.163\.com/w?e?api/(side-bar/mini-program/music-serv
 ^https://(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)/(artistview/v1/artist|album-entity-view/v2/album)/ url script-request-header https://aff.al/raw.githubusercontent.com/app2smile/rules/master/js/spotify-json.js
 ^https://(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)/user-customization-service/v1/customize$ url script-request-header https://aff.al/raw.githubusercontent.com/app2smile/rules/master/js/spotify-qx-header.js
 ^https://data-collector\.soulapp\.cn/api/data/report/v\d url script-request-body https://aff.al/raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/template/req_replace_body.js
-^https?://wrapper\.cyapi\.cn/v1/activity\? url echo-response application/json echo-response https://aff.al/raw.githubusercontent.com/Keywos/rule/main/mocks/caiyun.json
 ^https://www\.tailgdd\.com/v8/smart/app/config/get$ url response-body "data":\{.+\} response-body "data":{}
 ^https://api\.zhihu\.com/search/recommend_query/v2\? url response-body "recommend_queries":\{.+\} response-body "recommend_queries":{}
 ^https?://(ec|c)api\.lkcoffee\.com/resource/m/eorder/product/popAppTagProductList url response-body \{.+\} response-body {"status":"SUCCESS"}
@@ -1582,13 +1581,13 @@ https://api.rr.tv/user/profile url script-response-body https://aff.al/raw.githu
 https://api.rr.tv/v3plus/index/channel\?pageNum=1&position=CHANNEL_INDEX url script-response-body https://aff.al/raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/rrtv_json.js
 https://api.rr.tv/watch/v4 url script-response-body https://aff.al/raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/rrtv_json.js
 https://mgesq.api.mgtv.com/dsl/index.+ url script-response-body https://aff.al/raw.githubusercontent.com/Sliverkiss/QuantumultX/main/AdBlock/xmApp/xmApp.js
-https?://(ipv4|interface\d?)\.music\.163\.com/e?api/(batch|v\d/resource/comment/floor/get) url script-response-body https://aff.al/raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js
-https?://(ipv4|interface\d?)\.music\.163\.com/e?api/(homepage/block/page|link/page/rcmd/(resource/show|block/resource/multi/refresh)) url script-response-body https://aff.al/raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js
-https?://(ipv4|interface\d?)\.music\.163\.com/e?api/link/home/framework/tab url script-response-body https://aff.al/raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js
-https?://(ipv4|interface\d?)\.music\.163\.com/e?api/link/page/discovery/resource/show url script-response-body https://aff.al/raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js
-https?://(ipv4|interface\d?)\.music\.163\.com/e?api/link/position/show/resource url script-response-body https://aff.al/raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js
-https?://(ipv4|interface\d?)\.music\.163\.com/e?api/song/play/more/list/v\d url script-response-body https://aff.al/raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js
-https?://(ipv4|interface\d?)\.music\.163\.com/e?api/user/follow/users/mixed/get url script-response-body https://aff.al/raw.githubusercontent.com/Keywos/rule/main/script/wy/js/wyres.js
+https?://(ipv4|interface\d?)\.music\.163\.com/e?api/(batch|v\d/resource/comment/floor/get) url script-response-body https://aff.al/raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/wyy/wyy.js
+https?://(ipv4|interface\d?)\.music\.163\.com/e?api/(homepage/block/page|link/page/rcmd/(resource/show|block/resource/multi/refresh)) url script-response-body https://aff.al/raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/wyy/wyy.js
+https?://(ipv4|interface\d?)\.music\.163\.com/e?api/link/home/framework/tab url script-response-body https://aff.al/raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/wyy/wyy.js
+https?://(ipv4|interface\d?)\.music\.163\.com/e?api/link/page/discovery/resource/show url script-response-body https://aff.al/raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/wyy/wyy.js
+https?://(ipv4|interface\d?)\.music\.163\.com/e?api/link/position/show/resource url script-response-body https://aff.al/raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/wyy/wyy.js
+https?://(ipv4|interface\d?)\.music\.163\.com/e?api/song/play/more/list/v\d url script-response-body https://aff.al/raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/wyy/wyy.js
+https?://(ipv4|interface\d?)\.music\.163\.com/e?api/user/follow/users/mixed/get url script-response-body https://aff.al/raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/wyy/wyy.js
 DOMAIN, ad.mobile.youku.com, reject
 DOMAIN, adsmind.ugdtimg.com, reject
 DOMAIN, amdc.m.youku.com, reject
